@@ -92,3 +92,7 @@ Against port 9001 (blocking), only one `nc` session will be active at a time. Ag
 2. **Non-blocking I/O** returns immediately (or signals readiness), allowing a single thread to manage many connections.
 3. Go's standard `net` package already provides non-blocking I/O via its internal netpoller — the goroutine-based server is the idiomatic approach.
 4. The syscall-based server shows what happens "under the hood" and mirrors how event-loop systems (libuv, libev, epoll loops) work.
+
+## Contributing
+
+Contributions are welcome! Feel free to open issues or submit pull requests.
